@@ -1,0 +1,627 @@
+{
+ "duration": 118.67425,
+ "frames30": 3560,
+ "source": "silence-align (cost 4.94)",
+ "segments": [
+  [
+   0.131995,
+   1.1098
+  ],
+  [
+   1.95265,
+   3.26392
+  ],
+  [
+   3.54649,
+   5.3207
+  ],
+  [
+   5.95193,
+   6.68923
+  ],
+  [
+   7.23385,
+   7.91243
+  ],
+  [
+   8.23732,
+   8.80664
+  ],
+  [
+   9.39803,
+   10.178
+  ],
+  [
+   10.5515,
+   13.2703
+  ],
+  [
+   13.7438,
+   16.8065
+  ],
+  [
+   17.2627,
+   19.5903
+  ],
+  [
+   20.0158,
+   20.8913
+  ],
+  [
+   21.1091,
+   22.4107
+  ],
+  [
+   22.9284,
+   23.0352
+  ],
+  [
+   23.4084,
+   23.5215
+  ],
+  [
+   23.8874,
+   24.004
+  ],
+  [
+   24.5379,
+   26.3321
+  ],
+  [
+   26.481,
+   27.449
+  ],
+  [
+   27.9298,
+   28.7534
+  ],
+  [
+   28.9514,
+   30.2623
+  ],
+  [
+   30.7339,
+   31.5416
+  ],
+  [
+   32.0039,
+   33.1281
+  ],
+  [
+   33.476,
+   34.6038
+  ],
+  [
+   34.8648,
+   36.0761
+  ],
+  [
+   36.4014,
+   41.8248
+  ],
+  [
+   42.12,
+   45.0506
+  ],
+  [
+   45.4282,
+   47.8146
+  ],
+  [
+   48.0914,
+   50.5702
+  ],
+  [
+   50.8834,
+   52.0612
+  ],
+  [
+   52.3487,
+   53.6192
+  ],
+  [
+   53.7976,
+   54.9799
+  ],
+  [
+   55.273,
+   58.1604
+  ],
+  [
+   58.4378,
+   59.1447
+  ],
+  [
+   59.2676,
+   60.6882
+  ],
+  [
+   61.0007,
+   63.4481
+  ],
+  [
+   63.6602,
+   64.9971
+  ],
+  [
+   65.355,
+   67.425
+  ],
+  [
+   67.6706,
+   68.8341
+  ],
+  [
+   69.1135,
+   70.5424
+  ],
+  [
+   70.9157,
+   72.5835
+  ],
+  [
+   72.9596,
+   75.0956
+  ],
+  [
+   75.7572,
+   76.2131
+  ],
+  [
+   76.3378,
+   76.5459
+  ],
+  [
+   77.088,
+   77.1877
+  ],
+  [
+   77.8874,
+   78.0049
+  ],
+  [
+   78.6534,
+   78.7924
+  ],
+  [
+   79.3072,
+   81.3439
+  ],
+  [
+   81.5247,
+   82.0068
+  ],
+  [
+   82.3944,
+   86.015
+  ],
+  [
+   86.3533,
+   87.7536
+  ],
+  [
+   88.1303,
+   89.1746
+  ],
+  [
+   89.3151,
+   89.5799
+  ],
+  [
+   89.7,
+   89.9226
+  ],
+  [
+   90.206,
+   92.5294
+  ],
+  [
+   92.6907,
+   95.5854
+  ],
+  [
+   95.8832,
+   95.979
+  ],
+  [
+   96.3851,
+   97.4101
+  ],
+  [
+   97.7021,
+   99.269
+  ],
+  [
+   99.4026,
+   100.67
+  ],
+  [
+   100.992,
+   101.819
+  ],
+  [
+   101.995,
+   102.099
+  ],
+  [
+   102.484,
+   103.317
+  ],
+  [
+   103.648,
+   104.566
+  ],
+  [
+   104.923,
+   105.877
+  ],
+  [
+   106.208,
+   106.785
+  ],
+  [
+   107.15,
+   107.846
+  ],
+  [
+   108.114,
+   109.709
+  ],
+  [
+   110.046,
+   110.756
+  ],
+  [
+   111.038,
+   111.995
+  ],
+  [
+   112.247,
+   113.647
+  ],
+  [
+   113.936,
+   115.884
+  ],
+  [
+   116.18,
+   117.045
+  ],
+  [
+   117.591,
+   118.428
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Setiap malam,",
+   "s": 0.132,
+   "e": 1.11
+  },
+  {
+   "text": "tepat jam tiga pagi,",
+   "s": 1.953,
+   "e": 3.264
+  },
+  {
+   "text": "ada yang mengetuk pintu rumahku.",
+   "s": 3.546,
+   "e": 5.321
+  },
+  {
+   "text": "Tiga kali.",
+   "s": 5.952,
+   "e": 6.689
+  },
+  {
+   "text": "Tidak lebih,",
+   "s": 7.234,
+   "e": 7.912
+  },
+  {
+   "text": "tidak kurang.",
+   "s": 8.237,
+   "e": 8.807
+  },
+  {
+   "text": "Namaku Budi,",
+   "s": 9.398,
+   "e": 10.178
+  },
+  {
+   "text": "dan aku tinggal sendirian di rumah kecil di ujung kampung.",
+   "s": 10.552,
+   "e": 13.27
+  },
+  {
+   "text": "Seminggu sebelumnya, aku pergi ke makam untuk menengok nenek.",
+   "s": 13.744,
+   "e": 16.806
+  },
+  {
+   "text": "Pulangnya, sandal jepitku tinggal sebelah.",
+   "s": 17.263,
+   "e": 19.59
+  },
+  {
+   "text": "Malam pertama,",
+   "s": 20.016,
+   "e": 20.891
+  },
+  {
+   "text": "aku mendengar ketukan itu.",
+   "s": 21.109,
+   "e": 22.411
+  },
+  {
+   "text": "Tok,",
+   "s": 22.928,
+   "e": 23.035
+  },
+  {
+   "text": "tok,",
+   "s": 23.408,
+   "e": 23.521
+  },
+  {
+   "text": "tok.",
+   "s": 23.887,
+   "e": 24.004
+  },
+  {
+   "text": "Aku menarik selimut sampai ke hidung dan pura-pura tidur.",
+   "s": 24.538,
+   "e": 27.449
+  },
+  {
+   "text": "Malam kedua,",
+   "s": 27.93,
+   "e": 28.753
+  },
+  {
+   "text": "aku mengintip lewat jendela.",
+   "s": 28.951,
+   "e": 30.262
+  },
+  {
+   "text": "Teras kosong.",
+   "s": 30.734,
+   "e": 31.542
+  },
+  {
+   "text": "Tidak ada siapa-siapa.",
+   "s": 32.004,
+   "e": 33.128
+  },
+  {
+   "text": "Tapi begitu aku berbalik,",
+   "s": 33.476,
+   "e": 34.604
+  },
+  {
+   "text": "ketukan itu datang lagi.",
+   "s": 34.865,
+   "e": 36.076
+  },
+  {
+   "text": "Malam ketiga, aku memasang lonceng kecil di gagang pintu, berharap itu menakuti siapa pun yang datang.",
+   "s": 36.401,
+   "e": 41.825
+  },
+  {
+   "text": "Ternyata, aku sendiri yang melompat ketika loncengnya berbunyi.",
+   "s": 42.12,
+   "e": 45.051
+  },
+  {
+   "text": "Malam keempat, aku bertanya pada Pak RT.",
+   "s": 45.428,
+   "e": 47.815
+  },
+  {
+   "text": "Katanya, baca doa, lalu makan yang banyak.",
+   "s": 48.091,
+   "e": 50.57
+  },
+  {
+   "text": "Aku mencoba keduanya.",
+   "s": 50.883,
+   "e": 52.061
+  },
+  {
+   "text": "Ketukannya tetap datang,",
+   "s": 52.349,
+   "e": 53.619
+  },
+  {
+   "text": "hanya perutku yang kenyang.",
+   "s": 53.798,
+   "e": 54.98
+  },
+  {
+   "text": "Malam kelima, aku menaruh sebaskom air di depan pintu.",
+   "s": 55.273,
+   "e": 58.16
+  },
+  {
+   "text": "Kata orang,",
+   "s": 58.438,
+   "e": 59.145
+  },
+  {
+   "text": "makhluk halus tidak suka basah.",
+   "s": 59.268,
+   "e": 60.688
+  },
+  {
+   "text": "Paginya, yang basah hanya celana tidurku,",
+   "s": 61.001,
+   "e": 63.448
+  },
+  {
+   "text": "karena aku terpeleset sendiri.",
+   "s": 63.66,
+   "e": 64.997
+  },
+  {
+   "text": "Malam ketujuh, aku sudah lelah.",
+   "s": 65.355,
+   "e": 67.425
+  },
+  {
+   "text": "Mataku berkantung,",
+   "s": 67.671,
+   "e": 68.834
+  },
+  {
+   "text": "kopiku habis dua teko.",
+   "s": 69.114,
+   "e": 70.542
+  },
+  {
+   "text": "Jam dinding berdetak pelan.",
+   "s": 70.916,
+   "e": 72.584
+  },
+  {
+   "text": "Dua lewat lima puluh sembilan.",
+   "s": 72.96,
+   "e": 75.096
+  },
+  {
+   "text": "Lalu tiga.",
+   "s": 75.757,
+   "e": 76.546
+  },
+  {
+   "text": "Tok.",
+   "s": 77.088,
+   "e": 77.188
+  },
+  {
+   "text": "Tok.",
+   "s": 77.887,
+   "e": 78.005
+  },
+  {
+   "text": "Tok.",
+   "s": 78.653,
+   "e": 78.792
+  },
+  {
+   "text": "Kali ini, aku tidak bersembunyi.",
+   "s": 79.307,
+   "e": 81.344
+  },
+  {
+   "text": "Aku berdiri,",
+   "s": 81.525,
+   "e": 82.007
+  },
+  {
+   "text": "menarik napas panjang, dan memegang gagang pintu.",
+   "s": 82.394,
+   "e": 86.015
+  },
+  {
+   "text": "Dingin sekali.",
+   "s": 86.353,
+   "e": 87.754
+  },
+  {
+   "text": "Pintunya berderit terbuka.",
+   "s": 88.13,
+   "e": 89.923
+  },
+  {
+   "text": "Di teras berdiri sesosok bayangan putih,",
+   "s": 90.206,
+   "e": 92.529
+  },
+  {
+   "text": "tinggi, diam, dengan kain menutupi kepala.",
+   "s": 92.691,
+   "e": 95.585
+  },
+  {
+   "text": "Aku menelan ludah.",
+   "s": 95.883,
+   "e": 97.41
+  },
+  {
+   "text": "Dia mengangkat tangannya perlahan,",
+   "s": 97.702,
+   "e": 99.269
+  },
+  {
+   "text": "dan menyodorkan sesuatu.",
+   "s": 99.403,
+   "e": 100.67
+  },
+  {
+   "text": "Sebuah sandal jepit.",
+   "s": 100.992,
+   "e": 102.099
+  },
+  {
+   "text": "Sebelah kiri.",
+   "s": 102.484,
+   "e": 103.317
+  },
+  {
+   "text": "Warnanya hijau.",
+   "s": 103.648,
+   "e": 104.566
+  },
+  {
+   "text": "Itu sandalku.",
+   "s": 104.923,
+   "e": 105.877
+  },
+  {
+   "text": "Maaf, Pak,",
+   "s": 106.208,
+   "e": 106.785
+  },
+  {
+   "text": "katanya pelan.",
+   "s": 107.15,
+   "e": 107.846
+  },
+  {
+   "text": "Ketinggalan di makam minggu lalu.",
+   "s": 108.114,
+   "e": 109.709
+  },
+  {
+   "text": "Aku bengong.",
+   "s": 110.046,
+   "e": 110.756
+  },
+  {
+   "text": "Lalu aku bertanya,",
+   "s": 111.038,
+   "e": 111.995
+  },
+  {
+   "text": "kenapa harus jam tiga pagi?",
+   "s": 112.247,
+   "e": 113.647
+  },
+  {
+   "text": "Dia menggaruk kepalanya yang tertutup kain.",
+   "s": 113.936,
+   "e": 115.884
+  },
+  {
+   "text": "Jam segitu, Pak,",
+   "s": 116.18,
+   "e": 117.045
+  },
+  {
+   "text": "jam kerja kami.",
+   "s": 117.591,
+   "e": 118.428
+  }
+ ]
+}
