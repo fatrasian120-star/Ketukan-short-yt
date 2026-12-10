@@ -1,0 +1,53 @@
+name: Render Ketukan Jam Tiga Pagi
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]   # 20 x 178 frames = 3560 frames
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install && npx playwright install --with-deps chromium
+      - name: Render this shard (frames)
+        run: |
+          START=$(( ${{ matrix.shard }} * 178 )); END=$(( START + 177 ))
+          RESUME=1 node render.mjs frames "$START-$END" 1 0.95
+          test "$(ls frames/f*.jpg | wc -l)" -eq 178
+      - name: Pack shard into a high-quality clip (keeps artifacts small)
+        run: |
+          START=$(( ${{ matrix.shard }} * 178 ))
+          ffmpeg -v error -y -framerate 30 -start_number $START -i frames/f%04d.jpg -frames:v 178 -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p -r 30 seg_${{ matrix.shard }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "seg-${{ matrix.shard }}", path: "seg_${{ matrix.shard }}.mp4", retention-days: 3 }
+  finish:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy
+      - uses: actions/download-artifact@v4
+        with: { pattern: "seg-*", merge-multiple: true, path: segs }
+      - name: Audio stems + 50% mix lock
+        run: python3 audio.py && python3 mix.py voice.mp3 music.wav sfx.wav
+      - name: Join clips, add audio, QA
+        run: |
+          mkdir -p out
+          for i in $(seq 0 19); do echo "file 'segs/seg_$i.mp4'"; done > list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video_only.mp4
+          I=$(ffmpeg -nostats -i mix_raw.wav -af ebur128 -f null - 2>&1 | grep -E "^\s+I:" | tail -1 | awk '{print $2}')
+          G=$(python3 -c "print(round(-14 - float('$I'),2))"); echo "gain $G dB"
+          ffmpeg -v error -y -i mix_raw.wav -af "volume=${G}dB,alimiter=limit=0.891:level=false" -ar 48000 -ac 2 mix.wav
+          ffmpeg -v error -y -i video_only.mp4 -i mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/Ketukan-Jam-Tiga-Pagi.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height,r_frame_rate -of compact out/Ketukan-Jam-Tiga-Pagi.mp4
+          ffmpeg -i out/Ketukan-Jam-Tiga-Pagi.mp4 -vf "freezedetect=n=0.0005:d=0.4,blackdetect=d=0.05" -an -f null - 2>&1 | grep -E "freeze_start|black_start" || true
+          ffmpeg -v error -y -i out/Ketukan-Jam-Tiga-Pagi.mp4 -vf "fps=1/3,scale=180:-1,tile=10x4" -frames:v 1 out/qa_sheet.jpg
+      - uses: actions/upload-artifact@v4
+        with: { name: "video-final", path: out/ }
