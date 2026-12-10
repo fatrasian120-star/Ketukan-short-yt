@@ -1,0 +1,22 @@
+name: Extract project zip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract the zip into the repo root
+        run: |
+          ZIP=$(ls *.zip | head -1); echo "zip: $ZIP"
+          mkdir -p _x && unzip -q -o "$ZIP" -d _x
+          SRC=$(find _x -mindepth 1 -maxdepth 1 -type d | head -1)
+          (cd "$SRC" && tar cf - --exclude=./.github .) | tar xf -
+          rm -rf _x "$ZIP"
+          ls
+      - name: Commit
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A; git commit -m "Extract project files"; git push
