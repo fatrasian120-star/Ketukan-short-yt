@@ -19,6 +19,8 @@ jobs:
           START=$(( ${{ matrix.shard }} * 178 )); END=$(( START + 177 ))
           RESUME=1 node render.mjs frames "$START-$END" 1 0.95
           test "$(ls frames/f*.jpg | wc -l)" -eq 178
+      - name: Install ffmpeg
+        run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
       - name: Pack shard into a high-quality clip (keeps artifacts small)
         run: |
           START=$(( ${{ matrix.shard }} * 178 ))
@@ -33,6 +35,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install numpy
+      - name: Install ffmpeg
+        run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
       - uses: actions/download-artifact@v4
         with: { pattern: "seg-*", merge-multiple: true, path: segs }
       - name: Audio stems + 50% mix lock
